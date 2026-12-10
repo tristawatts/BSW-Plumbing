@@ -1,17 +1,41 @@
 /* Colors the navigation bar background */
 .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   background-color: #333333; /* deep grey */
-  padding: 15px 20px;
+  padding: 10px 20px;
+}
+
+.BSWtitle {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between logo and title */
+}
+
+.logo {
+  height: 60px; /* Adjust the size of the logo */
+  width: 60px; /* Adjust the size of the logo */
+}
+
+.BSWtitle {
+  font-size: 1.5rem; /* Adjust the size of the title */
+  color: #0098fb; /* White text */
+  margin: 0; /* Remove default margin */
 }
 
 /* Colors the navigation links */
 .navbar a {
   color: #ffffff; /* White text */
   text-decoration: none;
-  margin-right: 15px;
+  margin-left: 15px;
 }
 
 /* Changes link color when hovered over */
 .navbar a:hover {
-  color: #38bdf8; /* Light blue */
+  color: #0098fb; /* Light blue */
+}
+.navbar img {
+    width: 100px;
+    cursor: pointer;
 }
