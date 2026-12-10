@@ -1,0 +1,17 @@
+/* Colors the navigation bar background */
+.navbar {
+  background-color: #333333; /* deep grey */
+  padding: 15px 20px;
+}
+
+/* Colors the navigation links */
+.navbar a {
+  color: #ffffff; /* White text */
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+/* Changes link color when hovered over */
+.navbar a:hover {
+  color: #38bdf8; /* Light blue */
+}
