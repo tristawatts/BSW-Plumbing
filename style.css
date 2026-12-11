@@ -13,7 +13,7 @@
 .BSWtitle {
   display: flex;
   align-items: center;
-  gap: 12px; /* Space between logo and title */
+   /* gap: 12px;Space between logo and title */
   font-family: 'Bitter', serif; /* TILT WARP - Archivo Black*/
 }
 
@@ -22,6 +22,8 @@
   width: auto; /* Adjust the size of the logo */
   object-fit: contain; /* Ensure the logo maintains its aspect ratio */
   display: block; /* Ensure the logo is displayed as a block element */
+  margin-left: -30px; /* Remove left margin for mobile */
+  object-position: center;
 }
 
 .BSWtitle {
