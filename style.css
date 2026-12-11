@@ -16,6 +16,7 @@
 .logo {
   height: 60px; /* Adjust the size of the logo */
   width: 60px; /* Adjust the size of the logo */
+  object-fit: contain; /* Ensure the logo maintains its aspect ratio */
 }
 
 .BSWtitle {
@@ -44,11 +45,14 @@
   .navbar {
     flex-direction: column;
     align-items: flex-start;
+    padding: 10px;
   }
   
   .logo {
   height: 20px; /* Adjust the size of the logo */
   width: 20px; /* Adjust the size of the logo */
+  object-fit: contain; /* Ensure the logo maintains its aspect ratio */
+  display: block;
 }
 
 .BSWtitle {
