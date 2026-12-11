@@ -39,3 +39,20 @@
     width: 100px;
     cursor: pointer;
 }
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-links a {
+    margin: 10px 0; /* Adjust spacing for mobile */
+  }
+}
