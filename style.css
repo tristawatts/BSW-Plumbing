@@ -14,7 +14,7 @@
   display: flex;
   align-items: center;
   gap: 12px; /* Space between logo and title */
-  font-family: 'Bitter', sans-serif; /* TILT WARP - Archivo Black*/
+  font-family: 'Bitter', serif; /* TILT WARP - Archivo Black*/
 }
 
 .logo {
@@ -69,7 +69,7 @@
   font-size: 20px; /* Adjust the size of the title */
   color: #0098fb;
   margin: 0; /* Remove default margin */
-  font-family: 'Tilt Warp', sans-serif; /* TILT WARP - Archivo Black*/
+  font-family: 'Bitter', serif; /* TILT WARP - Archivo Black*/
 
 }
 
