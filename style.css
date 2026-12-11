@@ -14,7 +14,7 @@
   display: flex;
   align-items: center;
   gap: 12px; /* Space between logo and title */
-  font-family: 'Tilt Warp', sans-serif; /* TILT WARP - Archivo Black*/
+  font-family: 'Bitter', sans-serif; /* TILT WARP - Archivo Black*/
 }
 
 .logo {
