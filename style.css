@@ -19,8 +19,9 @@
 
 .logo {
   height: 60px; /* Adjust the size of the logo */
-  width: 60px; /* Adjust the size of the logo */
+  width: auto; /* Adjust the size of the logo */
   object-fit: contain; /* Ensure the logo maintains its aspect ratio */
+  display: block; /* Ensure the logo is displayed as a block element */
 }
 
 .BSWtitle {
@@ -53,7 +54,6 @@
     flex-direction: column;
     align-items: flex-start;
     padding: 10px;
-        background-color: red;
 
   }
   
@@ -62,8 +62,6 @@
     width: auto;
     object-fit: contain;
     display: block;
-        background-color: yellow;
-
 }
 
 .BSWtitle {
@@ -72,8 +70,7 @@
   flex-direction: row;
   width: 100%;
  white-space: normal;
-     background-color: blue;
-
+gap: 4px; /* Space between logo and title */
 }
 
 .BSWtitle h1 {
@@ -94,6 +91,8 @@
     width: 100%;
     gap: 10px; /* Adjust spacing between links */
     font-family: 'Open Sans', sans-serif; /* Font for the title TILT WARP*/
+        outline: 3px solid lime;
+
   }
 
   .nav-links a {
