@@ -64,6 +64,7 @@
     object-fit: contain;
     display: block;
     margin-left: -20px; /* Remove left margin for mobile */
+    object-position: center;
 }
 
 .BSWtitle {
@@ -81,6 +82,7 @@
   color: #0098fb;
   margin: 0; /* Remove default margin */
   font-family: 'Bitter', serif; /* TILT WARP - Archivo Black*/
+  margin-left: -20px; /* Add left margin for spacing */
 
 }
 
