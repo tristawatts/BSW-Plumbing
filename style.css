@@ -67,7 +67,7 @@
   font-size: 20px; /* Adjust the size of the title */
   color: #0098fb;
   margin: 0; /* Remove default margin */
-  font-family: 'Archivo Black', sans-serif; /* Font for the title TILT WARP*/
+  font-family: 'Tilt Warp', sans-serif; /* TILT WARP - Archivo Black*/
 
 }
 
@@ -78,6 +78,7 @@
     align-items: center;
     width: 100%;
     gap: 10px; /* Adjust spacing between links */
+    font-family: 'Open Sans', sans-serif; /* Font for the title TILT WARP*/
   }
 
   .nav-links a {
