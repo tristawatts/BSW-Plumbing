@@ -14,7 +14,7 @@
   display: flex;
   align-items: center;
   gap: 12px; /* Space between logo and title */
-  font-family: 'Archivo Black', sans-serif; /* Font for the title TILT WARP*/
+  font-family: 'Tilt Warp', sans-serif; /* TILT WARP - Archivo Black*/
 }
 
 .logo {
@@ -34,6 +34,8 @@
   color: #ffffff; /* White text */
   text-decoration: none;
   margin-left: 15px;
+  font-family: 'Open Sans', sans-serif; /* Font for the title TILT WARP*/
+
 }
 
 /* Changes link color when hovered over */
