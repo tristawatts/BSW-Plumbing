@@ -54,6 +54,7 @@
     flex-direction: column;
     align-items: flex-start;
     padding: 10px;
+    padding-left: 0; /* Remove left padding for mobile */
 
   }
   
@@ -62,6 +63,7 @@
     width: auto;
     object-fit: contain;
     display: block;
+    margin-left: -20px; /* Remove left margin for mobile */
 }
 
 .BSWtitle {
