@@ -49,13 +49,14 @@
 
 @media (max-width: 600px) {
   .navbar {
-    /*flex-direction: row;
-    align-items: flex-start;*/
+    flex-direction: row;
+    align-items: flex-start;
     padding: 10px;
   }
   
   .logo {
   align-items: flex-start;
+  flex-direction: row;
   height: 40px; /* Adjust the size of the logo */
   width: 40px; /* Adjust the size of the logo */
   object-fit: contain; /* Ensure the logo maintains its aspect ratio */
