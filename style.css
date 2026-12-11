@@ -45,12 +45,25 @@
     flex-direction: column;
     align-items: flex-start;
   }
+  
+  .logo {
+  height: 20px; /* Adjust the size of the logo */
+  width: 20px; /* Adjust the size of the logo */
+}
+
+.BSWtitle {
+  font-size: 28px; /* Adjust the size of the title */
+  color: #0098fb;
+  margin: 0; /* Remove default margin */
+}
 
   .nav-links {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    align-items: center;
     width: 100%;
+    gap: 10px; /* Adjust spacing between links */
   }
 
   .nav-links a {
