@@ -67,6 +67,7 @@
     display: block;
     margin-left: -25px; /* Remove left margin for mobile */
     object-position: center;
+    gap: 8px; /* Adjust spacing between logo and title */
 }
 
 .BSWtitle {
